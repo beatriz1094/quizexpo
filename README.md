@@ -48,3 +48,11 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+![pg1](./assets/images/Quiz.png)
+
+![pg2](./assets/images/quiz1.png)
+
+![pg3](./assets/images/quiz3.png)
+
+![pg4](./assets/images/quiz4.png)
